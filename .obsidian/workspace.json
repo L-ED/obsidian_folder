@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BFM/FB-CPR related work.md",
+                "file": "DDP methods for humanoids.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "FB-CPR related work"
+              "title": "DDP methods for humanoids"
             }
           },
           {
@@ -278,6 +278,7 @@
   },
   "active": "a56bb50452975332",
   "lastOpenFiles": [
+    "BFM/FB-CPR related work.md",
     "BFM/BFM-Zero losses.md",
     "SLAM notes.md",
     "Screenshot from 2024-03-20 18-19-23.png",
