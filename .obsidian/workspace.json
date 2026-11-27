@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BFM/BREEZE.md",
+                "file": "BFM/Unsupervised RL algorithms.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BREEZE"
+              "title": "Unsupervised RL algorithms"
             }
           },
           {
@@ -278,9 +278,12 @@
   },
   "active": "a56bb50452975332",
   "lastOpenFiles": [
+    "BFM/Untitled.md",
+    "BFM/Unsupervised RL algorithms.md",
+    "BFM/Unsupervised RL algorithms.md.tmp.6150.5a3f630c2d8e",
     "BFM/FB-CPR related work.md",
-    "BFM/BREEZE.md.tmp.6150.7d6633f294ff",
     "BFM/BREEZE.md",
+    "BFM/BREEZE.md.tmp.6150.7d6633f294ff",
     "BFM/BREEZE.md.tmp.6150.a142aea3c2c5",
     "DDP methods for humanoids.md",
     "BFM/BFM-Zero losses.md",
