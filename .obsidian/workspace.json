@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BFM/Unsupervised RL algorithms.md",
+                "file": "BFM/BREEZE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unsupervised RL algorithms"
+              "title": "BREEZE"
             }
           },
           {
@@ -185,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 344.5
   },
   "right": {
     "id": "17ca4793e442c4a6",
@@ -278,38 +278,47 @@
   },
   "active": "a56bb50452975332",
   "lastOpenFiles": [
-    "BFM/Untitled.md",
-    "BFM/Unsupervised RL algorithms.md",
-    "BFM/Unsupervised RL algorithms.md.tmp.6150.5a3f630c2d8e",
+    "Motion Retarget/Object Motion Retarget/OmniRetarget.md",
+    "Motion Retarget/Object Motion Retarget/Object Motion Retarget Methods.md",
+    "Motion Retarget/Object Motion Retarget/InterMimicGen.md",
+    "Motion Retarget/Object Motion Retarget/HOI-Retarget.md",
     "BFM/FB-CPR related work.md",
+    "Motion Retarget/Object Motion Retarget/VideoMimic.md",
+    "Motion Retarget/Object Motion Retarget/ReContact.md",
+    "Motion Retarget/Object Motion Retarget/OTRetarget.md",
+    "Motion Retarget/Object Motion Retarget/MeshMimic.md",
+    "Motion Retarget/Object Motion Retarget",
+    "Motion Retarget",
+    "BFM/Unsupervised RL algorithms.md",
     "BFM/BREEZE.md",
+    "BFM/Untitled.md",
+    "Parkour/Parkour Methods.md",
+    "Parkour/OmniRetarget.md",
+    "SLAM notes.md",
+    "Screenshot from 2024-03-20 18-19-34.png",
+    "Screenshot from 2024-03-20 18-19-23.png",
+    "Screenshot from 2024-03-20 18-18-57.png",
+    "Parkour/Deep Whole-body Parkour.md",
+    "BFM/BFM-Zero losses.md",
+    "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
+    "Parkour/Generate, Track, Improve.md",
+    "BFM/Unsupervised RL algorithms.md.tmp.6150.5a3f630c2d8e",
     "BFM/BREEZE.md.tmp.6150.7d6633f294ff",
     "BFM/BREEZE.md.tmp.6150.a142aea3c2c5",
     "DDP methods for humanoids.md",
-    "BFM/BFM-Zero losses.md",
-    "SLAM notes.md",
-    "Screenshot from 2024-03-20 18-19-23.png",
-    "Screenshot from 2024-03-20 18-18-57.png",
     "Learning to Walk in Minutes Using MassivelyParallel Deep Reinforcement Learning.md",
     "RL Relevant Notes.md",
-    "Screenshot from 2024-03-20 18-19-34.png",
     "RL.canvas",
     "Walk these ways.md",
     "VIO overview.md",
     "Untitled.canvas",
     "Computer vision.md",
     "Quaternions.md",
-    "PPO.md",
     "obsidian_folder/VLM.canvas",
     "obsidian_folder/RL.canvas",
-    "obsidian_folder/PPO.md",
     "obsidian_folder/obsidian_folder",
-    "obsidian_folder/Computer vision.md",
-    "obsidian_folder/CLIP.md",
-    "obsidian_folder/readme.md",
     "obsidian_folder",
     "obsidian",
-    "VLM.canvas",
-    "CLIP.md"
+    "VLM.canvas"
   ]
 }
