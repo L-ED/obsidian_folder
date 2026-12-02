@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BFM/BREEZE.md",
+                "file": "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BREEZE"
+              "title": "Whole-Body Locomotion via Motion Generation and Tracking"
             }
           },
           {
@@ -278,6 +278,11 @@
   },
   "active": "a56bb50452975332",
   "lastOpenFiles": [
+    "Parkour/Parkour Methods.md",
+    "Parkour/OmniRetarget.md",
+    "Parkour/Generate, Track, Improve.md",
+    "Parkour/Deep Whole-body Parkour.md",
+    "BFM/BREEZE.md",
     "Motion Retarget/Object Motion Retarget/OmniRetarget.md",
     "Motion Retarget/Object Motion Retarget/Object Motion Retarget Methods.md",
     "Motion Retarget/Object Motion Retarget/InterMimicGen.md",
@@ -290,18 +295,13 @@
     "Motion Retarget/Object Motion Retarget",
     "Motion Retarget",
     "BFM/Unsupervised RL algorithms.md",
-    "BFM/BREEZE.md",
     "BFM/Untitled.md",
-    "Parkour/Parkour Methods.md",
-    "Parkour/OmniRetarget.md",
     "SLAM notes.md",
     "Screenshot from 2024-03-20 18-19-34.png",
     "Screenshot from 2024-03-20 18-19-23.png",
     "Screenshot from 2024-03-20 18-18-57.png",
-    "Parkour/Deep Whole-body Parkour.md",
     "BFM/BFM-Zero losses.md",
     "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
-    "Parkour/Generate, Track, Improve.md",
     "BFM/Unsupervised RL algorithms.md.tmp.6150.5a3f630c2d8e",
     "BFM/BREEZE.md.tmp.6150.7d6633f294ff",
     "BFM/BREEZE.md.tmp.6150.a142aea3c2c5",
