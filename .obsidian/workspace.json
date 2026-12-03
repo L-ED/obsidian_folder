@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Parkour/Parkour Methods.md",
+                "file": "Parkour/Perceptive Humanoid Parkour.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Parkour Methods"
+              "title": "Perceptive Humanoid Parkour"
             }
           },
           {
@@ -281,12 +281,12 @@
   "active": "a56bb50452975332",
   "lastOpenFiles": [
     "Parkour/Perceptive BFM.md",
-    "Parkour/Perceptive Humanoid Parkour.md",
+    "Parkour/Parkour Methods.md",
     "Parkour/OmniRetarget.md",
     "Parkour/Deep Whole-body Parkour.md",
-    "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
-    "Parkour/Parkour Methods.md",
     "Parkour/Generate, Track, Improve.md",
+    "Parkour/Perceptive Humanoid Parkour.md",
+    "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
     "copilot/skills/obsidian-bases/SKILL.md",
     "copilot/skills/obsidian-bases/LICENSE",
     "copilot/skills/obsidian-bases/references/EXAMPLES.md",
