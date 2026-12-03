@@ -1,11 +1,12 @@
 #parkour #humanoid #papers
 
-Four approaches to perceptive humanoid parkour and the motion data that supports it.
+Six approaches to perceptive humanoid parkour, from reference generation to terrain-aware execution.
 
 Related notes · [[Object Motion Retarget Methods]]
 
 > [!summary] Methods at a glance
-> - **Perceptive tracking.** Deep Whole-body Parkour adds depth to the reference tracker.
+> - **Skill selection.** Perceptive Humanoid Parkour uses depth and velocity commands to choose and chain maneuvers.
+> - **Perceptive tracking.** Deep Whole-body Parkour adds depth to the reference tracker. Perceptive BFM adapts raw motion commands using a local height scan.
 > - **Generate and track.** One method fine-tunes the tracker with a frozen generator. Generate, Track, Improve fine-tunes the generator with a fixed tracker.
 > - **Reference data.** OmniRetarget builds scene-aligned references offline.
 
@@ -19,3 +20,5 @@ Related notes · [[Object Motion Retarget Methods]]
 | [[Whole-Body Locomotion via Motion Generation and Tracking]] | A diffusion model generates terrain-aware references online. An RL tracker is fine-tuned in closed loop with the frozen generator.                          | [arXiv 2604.17335](https://arxiv.org/pdf/2604.17335) | [Project](https://wholebodylocomotion.github.io/)                                                                                                                                                                  |
 | [[Generate, Track, Improve]]                                 | A depth-conditioned flow-matching generator proposes trajectories for a perceptive tracker. Off-policy RL improves the generator using simulated execution. | [arXiv 2609.31577](https://arxiv.org/pdf/2609.31577) | [Project](https://zolkin1.github.io/generate-track-improve/)                                                                                                                                                       |
 | [[Parkour/OmniRetarget\|OmniRetarget]]                                             | An interaction-mesh optimizer generates terrain- and object-aligned robot references for proprioceptive RL trackers.                                        | [arXiv 2509.26633](https://arxiv.org/pdf/2509.26633) | [Code](https://github.com/amazon-far/holosoma) · [Project](https://omniretarget.github.io/)                                                                                                                        |
+| [[Perceptive Humanoid Parkour]] | Uses offline motion matching and DAgger + PPO to learn obstacle-driven skill selection from depth. | [arXiv 2602.15827](https://arxiv.org/pdf/2602.15827) | [Code](https://github.com/amazon-far/php_parkour) · [Project](https://php-parkour.github.io/) |
+| [[Perceptive BFM]] | Adapts raw motion references online using a terrain-conditioned tracker trained on offline terrain-conformal supervision. | [arXiv 2606.08059](https://arxiv.org/abs/2606.08059) | [Code](https://github.com/Mondo-Robotics/PMT) · [Project](https://acodedog.github.io/perceptive-bfm/) |
