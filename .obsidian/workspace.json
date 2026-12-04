@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Parkour/OmniRetarget.md",
+                "file": "LocoManipulation/DiPLO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OmniRetarget"
+              "title": "DiPLO"
             }
           },
           {
@@ -278,13 +278,35 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "a56bb50452975332",
+  "active": "6d972ec71cedc7e0",
   "lastOpenFiles": [
+    "BFM/BREEZE.md",
+    "LocoManipulation/DiPLO.md",
+    "LocoManipulation/attachments/GRAIL-tracking.jpg",
+    "LocoManipulation/attachments/Weave-pipeline.png",
+    "LocoManipulation/attachments/OmniContact-pipeline.png",
+    "LocoManipulation/attachments/HALOMI-reference-adaptation.png",
+    "LocoManipulation/attachments/HALOMI-controller.png",
+    "LocoManipulation/attachments/GRAIL-generation.jpg",
+    "LocoManipulation/attachments/DiPLO-pipeline.png",
+    "LocoManipulation/attachments/DiPLO-denoiser.png",
+    "LocoManipulation/attachments",
+    "LocoManipulation/Weave.md",
+    "LocoManipulation/OmniContact.md",
+    "LocoManipulation/LocoManipulation.md",
+    "LocoManipulation/HALOMI.md",
+    "LocoManipulation/GRAIL.md",
+    "LocoManipulation",
+    "BFM/BFM-Zero losses.md",
+    "Parkour/Deep Whole-body Parkour.md",
+    "VLM.canvas",
+    "2026-12-04.md",
+    "Untitled.canvas",
+    "Untitled.base",
+    "Parkour/OmniRetarget.md",
     "Parkour/Perceptive Humanoid Parkour.md",
     "Parkour/Perceptive BFM.md",
     "Parkour/Parkour Methods.md",
-    "Parkour/OmniRetarget.md",
-    "Parkour/Deep Whole-body Parkour.md",
     "Parkour/Generate, Track, Improve.md",
     "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
     "copilot/skills/obsidian-bases/SKILL.md",
@@ -301,28 +323,13 @@
     "copilot/skills/obsidian-markdown/references",
     "copilot/skills/obsidian-markdown",
     "copilot/skills",
-    "copilot",
-    "BFM/BREEZE.md",
     "Motion Retarget/Object Motion Retarget/OmniRetarget.md",
     "Motion Retarget/Object Motion Retarget/Object Motion Retarget Methods.md",
     "Motion Retarget/Object Motion Retarget/InterMimicGen.md",
-    "Motion Retarget/Object Motion Retarget/HOI-Retarget.md",
-    "BFM/FB-CPR related work.md",
-    "Motion Retarget/Object Motion Retarget/VideoMimic.md",
-    "Motion Retarget/Object Motion Retarget/ReContact.md",
-    "Motion Retarget/Object Motion Retarget/OTRetarget.md",
-    "Motion Retarget/Object Motion Retarget/MeshMimic.md",
-    "Motion Retarget/Object Motion Retarget",
-    "Motion Retarget",
-    "BFM/Unsupervised RL algorithms.md",
-    "BFM/Untitled.md",
     "Screenshot from 2024-03-20 18-19-34.png",
     "Screenshot from 2024-03-20 18-19-23.png",
-    "Screenshot from 2024-03-20 18-18-57.png",
     "RL.canvas",
-    "Untitled.canvas",
     "obsidian_folder/VLM.canvas",
-    "obsidian_folder/RL.canvas",
-    "VLM.canvas"
+    "obsidian_folder/RL.canvas"
   ]
 }
