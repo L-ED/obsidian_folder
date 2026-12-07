@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LocoManipulation/DiPLO.md",
+                "file": "LocoManipulation/GRAIL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DiPLO"
+              "title": "GRAIL"
             }
           },
           {
@@ -278,10 +278,10 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "6d972ec71cedc7e0",
+  "active": "a56bb50452975332",
   "lastOpenFiles": [
-    "BFM/BREEZE.md",
     "LocoManipulation/DiPLO.md",
+    "BFM/BREEZE.md",
     "LocoManipulation/attachments/GRAIL-tracking.jpg",
     "LocoManipulation/attachments/Weave-pipeline.png",
     "LocoManipulation/attachments/OmniContact-pipeline.png",
