@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LocoManipulation/DiPLO.md",
+                "file": "Motion Retarget/Object Motion Retarget/InterMimicGen.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DiPLO"
+              "title": "InterMimicGen"
             }
           },
           {
@@ -280,6 +280,14 @@
   },
   "active": "a56bb50452975332",
   "lastOpenFiles": [
+    "Motion Retarget/Object Motion Retarget/HOI-Retarget.md",
+    "Motion Retarget/Object Motion Retarget/ReContact.md",
+    "LocoManipulation/OmniContact.md",
+    "LocoManipulation/Weave.md",
+    "LocoManipulation/LocoManipulation.md",
+    "LocoManipulation/HALOMI.md",
+    "LocoManipulation/GRAIL.md",
+    "LocoManipulation/DiPLO.md",
     "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
     "Parkour/P-BFM.md",
     "Parkour/attachments/P-BFM-architecture.png",
@@ -288,10 +296,8 @@
     "Parkour/Generate, Track, Improve.md",
     "Parkour/Deep Whole-body Parkour.md",
     "Parkour/Perceptive Humanoid Parkour.md",
-    "LocoManipulation/GRAIL.md",
     "Parkour/attachments/Whole-Body-Locomotion-pipeline.png",
     "Parkour/attachments",
-    "LocoManipulation/DiPLO.md",
     "BFM/BREEZE.md",
     "LocoManipulation/attachments/GRAIL-tracking.jpg",
     "LocoManipulation/attachments/Weave-pipeline.png",
@@ -302,10 +308,6 @@
     "LocoManipulation/attachments/DiPLO-pipeline.png",
     "LocoManipulation/attachments/DiPLO-denoiser.png",
     "LocoManipulation/attachments",
-    "LocoManipulation/Weave.md",
-    "LocoManipulation/OmniContact.md",
-    "LocoManipulation/LocoManipulation.md",
-    "LocoManipulation/HALOMI.md",
     "LocoManipulation",
     "BFM/BFM-Zero losses.md",
     "VLM.canvas",
@@ -326,8 +328,6 @@
     "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
     "copilot/skills/obsidian-markdown/references",
     "copilot/skills/obsidian-markdown",
-    "Motion Retarget/Object Motion Retarget/OmniRetarget.md",
-    "Motion Retarget/Object Motion Retarget/Object Motion Retarget Methods.md",
     "RL.canvas",
     "obsidian_folder/VLM.canvas",
     "obsidian_folder/RL.canvas"
