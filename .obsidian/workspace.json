@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
+                "file": "LocoManipulation/DiPLO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Whole-Body Locomotion via Motion Generation and Tracking"
+              "title": "DiPLO"
             }
           },
           {
@@ -280,6 +280,7 @@
   },
   "active": "a56bb50452975332",
   "lastOpenFiles": [
+    "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
     "Parkour/P-BFM.md",
     "Parkour/attachments/P-BFM-architecture.png",
     "Parkour/Parkour Methods.md",
@@ -312,7 +313,6 @@
     "Untitled.canvas",
     "Untitled.base",
     "Parkour/Perceptive BFM.md",
-    "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
     "copilot/skills/obsidian-bases/SKILL.md",
     "copilot/skills/obsidian-bases/LICENSE",
     "copilot/skills/obsidian-bases/references/EXAMPLES.md",
