@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
+                "file": "Motion Retarget/Object Motion Retarget/HOI-Retarget.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Whole-Body Locomotion via Motion Generation and Tracking"
+              "title": "HOI-Retarget"
             }
           },
           {
@@ -280,6 +280,7 @@
   },
   "active": "a56bb50452975332",
   "lastOpenFiles": [
+    "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
     "Parkour/Perceptive BFM.md",
     "Parkour/Generate, Track, Improve.md",
     "Parkour/Deep Whole-body Parkour.md",
@@ -292,7 +293,6 @@
     "LocoManipulation/HALOMI.md",
     "LocoManipulation/GRAIL.md",
     "LocoManipulation/DiPLO.md",
-    "Parkour/Whole-Body Locomotion via Motion Generation and Tracking.md",
     "Parkour/P-BFM.md",
     "Parkour/attachments/P-BFM-architecture.png",
     "Parkour/Parkour Methods.md",
