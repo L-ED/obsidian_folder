@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Motion Retarget/Object Motion Retarget/MeshMimic.md",
+                "file": "Parkour/Motion datasets.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MeshMimic"
+              "title": "Motion datasets"
             }
           },
           {
@@ -280,6 +280,9 @@
   },
   "active": "a56bb50452975332",
   "lastOpenFiles": [
+    "Motion Retarget/Object Motion Retarget/Object Motion Retarget Methods.md",
+    "Motion Retarget/Object Motion Retarget/MeshMimic.md",
+    "Parkour/Motion datasets.md",
     "Motion Retarget/Object Motion Retarget/VideoMimic.md",
     "Motion Retarget/Object Motion Retarget/InterMimicGen.md",
     "Motion Retarget/Object Motion Retarget/ReContact.md",
@@ -320,12 +323,9 @@
     "copilot/skills/obsidian-bases/SKILL.md",
     "copilot/skills/obsidian-bases/LICENSE",
     "copilot/skills/obsidian-bases/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
     "copilot/skills/obsidian-bases/references",
     "copilot/skills/obsidian-bases",
-    "copilot/skills/obsidian-markdown/SKILL.md",
     "copilot/skills/obsidian-markdown/LICENSE",
-    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
     "copilot/skills/obsidian-markdown/references",
     "copilot/skills/obsidian-markdown",
     "RL.canvas",
