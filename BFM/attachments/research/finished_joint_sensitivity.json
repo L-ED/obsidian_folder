@@ -1,0 +1,430 @@
+{
+  "checkpoint": "/home/led/bfm_mjlab/logs/rsl_rl/g1_fbcpr/2026-12-08_15-46-34_finetune_templ_small/model_best.pt",
+  "num_motions": 1,
+  "steps": 263,
+  "joint_tracking_error": {
+    "per_joint_rms_mean": 0.30784353613853455,
+    "per_joint_rms_max": 0.8771283626556396,
+    "norm_over_joints_mean (=error_joint_pos)": 1.855075716972351,
+    "per_joint_rms": [
+      0.32447096705436707,
+      0.15329962968826294,
+      0.1610906571149826,
+      0.7513324618339539,
+      0.2252996265888214,
+      0.10298564285039902,
+      0.2919725477695465,
+      0.19035694003105164,
+      0.3453417122364044,
+      0.751505970954895,
+      0.2422255575656891,
+      0.13705410063266754,
+      0.13937972486019135,
+      0.10196563601493835,
+      0.10754886269569397,
+      0.8247448205947876,
+      0.29157063364982605,
+      0.39718443155288696,
+      0.3663548529148102,
+      0.19786548614501953,
+      0.11437762528657913,
+      0.06909088045358658,
+      0.8771283626556396,
+      0.24920715391635895,
+      0.3391038477420807,
+      0.4469267427921295,
+      0.16769865155220032,
+      0.2960813343524933,
+      0.26429784297943115
+    ],
+    "joint_names": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ]
+  },
+  "sanity_rebuilt_vs_env_obs": {
+    "state_max_abs_diff": 1.210719347000122e-07,
+    "privileged_state_max_abs_diff": 2.86102294921875e-06
+  },
+  "results": {
+    "clean": {
+      "Q(s=data)": 3469.0185546875,
+      "M(s=data, ref frame f+1+10)": 2418.401611328125,
+      "M(s=data, random dataset frames)": 565.2584838867188,
+      "M(s=data, s'=data)": 3168.031982421875,
+      "M(s=data, s'=pol)": 2883.785888671875,
+      "Q(s=pol)": 3721.73046875,
+      "M(s=pol, ref frame f+1+10)": 2443.609130859375,
+      "M(s=pol, random dataset frames)": 574.3200073242188,
+      "M(s=pol, s'=data)": 3471.3759765625,
+      "M(s=pol, s'=pol)": 4841.15673828125,
+      "r(s'=data) = B^T z": 229.06459045410156,
+      "r(s'=pol) = B^T z": 68.23558807373047
+    },
+    "scales": {
+      "0.25": {
+        "Q(s=data) perturbed s": {
+          "mean": 3385.433349609375,
+          "ratio": 0.9759052395820618,
+          "frac_lower": 0.6015325784683228
+        },
+        "M(s=data, s'=data) perturbed s": {
+          "mean": 3092.44677734375,
+          "ratio": 0.9761412739753723,
+          "frac_lower": 0.6206896305084229
+        },
+        "M(s=data, s'=data) perturbed s'": {
+          "mean": 2707.979736328125,
+          "ratio": 0.8547829389572144,
+          "frac_lower": 0.7662835121154785
+        },
+        "M(s=data, s'=data) perturbed both": {
+          "mean": 2656.486572265625,
+          "ratio": 0.8385289907455444,
+          "frac_lower": 0.7624520659446716
+        },
+        "M(s=data, s'=data) perturbed s' joints_only": {
+          "mean": 2796.206787109375,
+          "ratio": 0.8826321363449097,
+          "frac_lower": 0.7969348430633545
+        },
+        "M(s=data, s'=pol) perturbed s": {
+          "mean": 2777.129638671875,
+          "ratio": 0.9630151987075806,
+          "frac_lower": 0.6168582439422607
+        },
+        "M(s=data, s'=pol) perturbed s'": {
+          "mean": 2226.597900390625,
+          "ratio": 0.7721092700958252,
+          "frac_lower": 0.7471264004707336
+        },
+        "M(s=data, s'=pol) perturbed both": {
+          "mean": 2146.043701171875,
+          "ratio": 0.7441757917404175,
+          "frac_lower": 0.7816091775894165
+        },
+        "M(s=data, s'=pol) perturbed s' joints_only": {
+          "mean": 2254.62744140625,
+          "ratio": 0.7818289995193481,
+          "frac_lower": 0.9157087802886963
+        },
+        "Q(s=pol) perturbed s": {
+          "mean": 3539.383056640625,
+          "ratio": 0.951004683971405,
+          "frac_lower": 0.7279693484306335
+        },
+        "M(s=pol, s'=data) perturbed s": {
+          "mean": 3288.706787109375,
+          "ratio": 0.9473784565925598,
+          "frac_lower": 0.7509578466415405
+        },
+        "M(s=pol, s'=data) perturbed s'": {
+          "mean": 2974.203369140625,
+          "ratio": 0.8567793965339661,
+          "frac_lower": 0.7739463448524475
+        },
+        "M(s=pol, s'=data) perturbed both": {
+          "mean": 2854.945556640625,
+          "ratio": 0.8224247694015503,
+          "frac_lower": 0.8122605085372925
+        },
+        "M(s=pol, s'=data) perturbed s' joints_only": {
+          "mean": 3076.188232421875,
+          "ratio": 0.8861581683158875,
+          "frac_lower": 0.7432950139045715
+        },
+        "M(s=pol, s'=pol) perturbed s": {
+          "mean": 4396.9970703125,
+          "ratio": 0.9082533717155457,
+          "frac_lower": 0.8352490067481995
+        },
+        "M(s=pol, s'=pol) perturbed s'": {
+          "mean": 3754.654052734375,
+          "ratio": 0.7755696177482605,
+          "frac_lower": 0.8850574493408203
+        },
+        "M(s=pol, s'=pol) perturbed both": {
+          "mean": 3441.51171875,
+          "ratio": 0.7108862400054932,
+          "frac_lower": 0.9157087802886963
+        },
+        "M(s=pol, s'=pol) perturbed s' joints_only": {
+          "mean": 3878.1943359375,
+          "ratio": 0.8010883927345276,
+          "frac_lower": 0.9578543901443481
+        },
+        "r(s'=data) perturbed s'": {
+          "mean": 202.2239227294922,
+          "ratio": 0.8828248977661133,
+          "frac_lower": 0.9310344457626343
+        },
+        "r(s'=data) perturbed s' joints_only": {
+          "mean": 208.81362915039062,
+          "ratio": 0.9115927815437317,
+          "frac_lower": 0.9578543901443481
+        },
+        "r(s'=pol) perturbed s'": {
+          "mean": 57.236351013183594,
+          "ratio": 0.8388049602508545,
+          "frac_lower": 0.6206896305084229
+        },
+        "r(s'=pol) perturbed s' joints_only": {
+          "mean": 54.82588577270508,
+          "ratio": 0.8034793734550476,
+          "frac_lower": 0.7203065156936646
+        }
+      },
+      "0.5": {
+        "Q(s=data) perturbed s": {
+          "mean": 3069.19140625,
+          "ratio": 0.8847434520721436,
+          "frac_lower": 0.7471264004707336
+        },
+        "M(s=data, s'=data) perturbed s": {
+          "mean": 2808.26953125,
+          "ratio": 0.8864397406578064,
+          "frac_lower": 0.7432950139045715
+        },
+        "M(s=data, s'=data) perturbed s'": {
+          "mean": 2120.703857421875,
+          "ratio": 0.6694073677062988,
+          "frac_lower": 0.8965517282485962
+        },
+        "M(s=data, s'=data) perturbed both": {
+          "mean": 1923.9390869140625,
+          "ratio": 0.6072978973388672,
+          "frac_lower": 0.9003831148147583
+        },
+        "M(s=data, s'=data) perturbed s' joints_only": {
+          "mean": 2403.891845703125,
+          "ratio": 0.7587965726852417,
+          "frac_lower": 0.8965517282485962
+        },
+        "M(s=data, s'=pol) perturbed s": {
+          "mean": 2519.190185546875,
+          "ratio": 0.873570442199707,
+          "frac_lower": 0.6819922924041748
+        },
+        "M(s=data, s'=pol) perturbed s'": {
+          "mean": 1485.5323486328125,
+          "ratio": 0.5151326656341553,
+          "frac_lower": 0.8429118394851685
+        },
+        "M(s=data, s'=pol) perturbed both": {
+          "mean": 1347.158935546875,
+          "ratio": 0.46714943647384644,
+          "frac_lower": 0.8467432856559753
+        },
+        "M(s=data, s'=pol) perturbed s' joints_only": {
+          "mean": 1671.719482421875,
+          "ratio": 0.5796961188316345,
+          "frac_lower": 0.9655172228813171
+        },
+        "Q(s=pol) perturbed s": {
+          "mean": 3283.02001953125,
+          "ratio": 0.8821219205856323,
+          "frac_lower": 0.8659003376960754
+        },
+        "M(s=pol, s'=data) perturbed s": {
+          "mean": 3041.308837890625,
+          "ratio": 0.8761104941368103,
+          "frac_lower": 0.8505746722221375
+        },
+        "M(s=pol, s'=data) perturbed s'": {
+          "mean": 2327.553955078125,
+          "ratio": 0.6704989671707153,
+          "frac_lower": 0.8927202820777893
+        },
+        "M(s=pol, s'=data) perturbed both": {
+          "mean": 2099.786376953125,
+          "ratio": 0.6048858761787415,
+          "frac_lower": 0.9157087802886963
+        },
+        "M(s=pol, s'=data) perturbed s' joints_only": {
+          "mean": 2646.3525390625,
+          "ratio": 0.7623353004455566,
+          "frac_lower": 0.8773946166038513
+        },
+        "M(s=pol, s'=pol) perturbed s": {
+          "mean": 3840.406005859375,
+          "ratio": 0.7932827472686768,
+          "frac_lower": 0.9310344457626343
+        },
+        "M(s=pol, s'=pol) perturbed s'": {
+          "mean": 2470.960205078125,
+          "ratio": 0.5104069709777832,
+          "frac_lower": 0.984674334526062
+        },
+        "M(s=pol, s'=pol) perturbed both": {
+          "mean": 2080.19384765625,
+          "ratio": 0.4296894371509552,
+          "frac_lower": 1.0
+        },
+        "M(s=pol, s'=pol) perturbed s' joints_only": {
+          "mean": 2939.679443359375,
+          "ratio": 0.6072266697883606,
+          "frac_lower": 0.9885057210922241
+        },
+        "r(s'=data) perturbed s'": {
+          "mean": 167.96368408203125,
+          "ratio": 0.7332590222358704,
+          "frac_lower": 0.992337167263031
+        },
+        "r(s'=data) perturbed s' joints_only": {
+          "mean": 187.32806396484375,
+          "ratio": 0.8177958130836487,
+          "frac_lower": 1.0
+        },
+        "r(s'=pol) perturbed s'": {
+          "mean": 47.4645881652832,
+          "ratio": 0.6955987215042114,
+          "frac_lower": 0.6628352403640747
+        },
+        "r(s'=pol) perturbed s' joints_only": {
+          "mean": 43.450618743896484,
+          "ratio": 0.6367735862731934,
+          "frac_lower": 0.7816091775894165
+        }
+      },
+      "1.0": {
+        "Q(s=data) perturbed s": {
+          "mean": 2645.2939453125,
+          "ratio": 0.7625482082366943,
+          "frac_lower": 0.8352490067481995
+        },
+        "M(s=data, s'=data) perturbed s": {
+          "mean": 2436.263427734375,
+          "ratio": 0.7690147757530212,
+          "frac_lower": 0.8199233412742615
+        },
+        "M(s=data, s'=data) perturbed s'": {
+          "mean": 1376.713623046875,
+          "ratio": 0.4345642924308777,
+          "frac_lower": 0.9731800556182861
+        },
+        "M(s=data, s'=data) perturbed both": {
+          "mean": 1147.7896728515625,
+          "ratio": 0.3623036742210388,
+          "frac_lower": 0.9770114421844482
+        },
+        "M(s=data, s'=data) perturbed s' joints_only": {
+          "mean": 1930.350830078125,
+          "ratio": 0.6093217730522156,
+          "frac_lower": 0.9731800556182861
+        },
+        "M(s=data, s'=pol) perturbed s": {
+          "mean": 2156.615966796875,
+          "ratio": 0.7478418946266174,
+          "frac_lower": 0.7931034564971924
+        },
+        "M(s=data, s'=pol) perturbed s'": {
+          "mean": 863.00634765625,
+          "ratio": 0.29926159977912903,
+          "frac_lower": 0.9425287246704102
+        },
+        "M(s=data, s'=pol) perturbed both": {
+          "mean": 772.2335815429688,
+          "ratio": 0.26778465509414673,
+          "frac_lower": 0.9501915574073792
+        },
+        "M(s=data, s'=pol) perturbed s' joints_only": {
+          "mean": 1093.04248046875,
+          "ratio": 0.37903037667274475,
+          "frac_lower": 0.992337167263031
+        },
+        "Q(s=pol) perturbed s": {
+          "mean": 2738.489990234375,
+          "ratio": 0.7358109354972839,
+          "frac_lower": 0.9540229439735413
+        },
+        "M(s=pol, s'=data) perturbed s": {
+          "mean": 2556.61865234375,
+          "ratio": 0.7364856600761414,
+          "frac_lower": 0.9348658919334412
+        },
+        "M(s=pol, s'=data) perturbed s'": {
+          "mean": 1486.06787109375,
+          "ratio": 0.4280918836593628,
+          "frac_lower": 0.9616857767105103
+        },
+        "M(s=pol, s'=data) perturbed both": {
+          "mean": 1204.7061767578125,
+          "ratio": 0.34703996777534485,
+          "frac_lower": 0.992337167263031
+        },
+        "M(s=pol, s'=data) perturbed s' joints_only": {
+          "mean": 2142.47412109375,
+          "ratio": 0.6171829700469971,
+          "frac_lower": 0.9578543901443481
+        },
+        "M(s=pol, s'=pol) perturbed s": {
+          "mean": 2928.503173828125,
+          "ratio": 0.6049180626869202,
+          "frac_lower": 0.9885057210922241
+        },
+        "M(s=pol, s'=pol) perturbed s'": {
+          "mean": 1243.49072265625,
+          "ratio": 0.2568581700325012,
+          "frac_lower": 0.9961685538291931
+        },
+        "M(s=pol, s'=pol) perturbed both": {
+          "mean": 955.2092895507812,
+          "ratio": 0.19731013476848602,
+          "frac_lower": 1.0
+        },
+        "M(s=pol, s'=pol) perturbed s' joints_only": {
+          "mean": 1875.5162353515625,
+          "ratio": 0.3874107599258423,
+          "frac_lower": 1.0
+        },
+        "r(s'=data) perturbed s'": {
+          "mean": 116.99958038330078,
+          "ratio": 0.5107711553573608,
+          "frac_lower": 1.0
+        },
+        "r(s'=data) perturbed s' joints_only": {
+          "mean": 157.37692260742188,
+          "ratio": 0.687041699886322,
+          "frac_lower": 1.0
+        },
+        "r(s'=pol) perturbed s'": {
+          "mean": 34.295570373535156,
+          "ratio": 0.5026053190231323,
+          "frac_lower": 0.7777777314186096
+        },
+        "r(s'=pol) perturbed s' joints_only": {
+          "mean": 29.81198501586914,
+          "ratio": 0.4368979036808014,
+          "frac_lower": 0.8927202820777893
+        }
+      }
+    }
+  }
+}
